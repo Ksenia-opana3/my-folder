@@ -1,3 +1,5 @@
 Hello World!
 
-I stude in netology
+I study in netology
+# Im Ksenia
+
